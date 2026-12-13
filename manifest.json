@@ -1,8 +1,8 @@
 {
-    "version":  1,
-    "url":  "https://github.com/billybrianm/azf-releases/releases/download/game-v1/azf-game.zip",
-    "size":  111512790,
-    "sha256":  "CB6B420794066BB2A57E7E7FBF40F0C249066F9F23B6C7269C7BE7DD25E51E90",
+    "version":  2,
+    "url":  "https://github.com/billybrianm/azf-releases/releases/download/game-v2/azf-game.zip",
+    "size":  111512522,
+    "sha256":  "FF6ACEC63583F6981632E8A317CD4D70C99C6D807515784FA571711CC9BB0246",
     "server":  {
                    "host":  "127.0.0.1",
                    "port":  7777

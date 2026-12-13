@@ -8,6 +8,14 @@
     "patchNotes":  [
                        {
                            "date":  "13/12",
+                           "title":  "Versão 0.1.4",
+                           "lines":  [
+                                         "Botão de sair do jogo na tela inicial e no menu principal",
+                                         "Botão de sair do jogo no menu do Esc, inclusive durante a partida"
+                                     ]
+                       },
+                       {
+                           "date":  "13/12",
                            "title":  "Chegou o launcher",
                            "lines":  [
                                          "Versão 0.1.3 do jogo",
