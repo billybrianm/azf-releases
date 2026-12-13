@@ -8,6 +8,14 @@
     "patchNotes":  [
                        {
                            "date":  "13/12",
+                           "title":  "Versão 0.1.5",
+                           "lines":  [
+                                         "A jungle agora aparece 10 s depois da primeira leva de creeps das lanes (antes já estava lá no começo)",
+                                         "Seu ping aparece no canto da tela"
+                                     ]
+                       },
+                       {
+                           "date":  "13/12",
                            "title":  "Versão 0.1.4",
                            "lines":  [
                                          "Botão de sair do jogo na tela inicial e no menu principal",
