@@ -7,6 +7,14 @@
     "patchNotes":  [
                        {
                            "date":  "13/12",
+                           "title":  "Versão 0.1.6",
+                           "lines":  [
+                                         "A tela de criar sala avisa quando o servidor está offline para novas partidas",
+                                         "Se o servidor não responder, o jogo mostra Servidor offline"
+                                     ]
+                       },
+                       {
+                           "date":  "13/12",
                            "title":  "Versão 0.1.5",
                            "lines":  [
                                          "A jungle agora aparece 10 s depois da primeira leva de creeps das lanes (antes já estava lá no começo)",
