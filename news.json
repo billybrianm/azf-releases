@@ -1,9 +1,19 @@
 {
-  "patchNotes": [],
-  "jokes": [
-    "Cezer. Visto na selva com pombos.",
-    "Cezer. Procurado por criar pombos sem licença.",
-    "Fiado só amanhã.",
-    "O Zé Frinho agradece a preferência."
-  ]
+    "jokes":  [
+                  "Cezer. Visto na selva com pombos.",
+                  "Cezer. Procurado por criar pombos sem licença.",
+                  "Fiado só amanhã.",
+                  "O Zé Frinho agradece a preferência."
+              ],
+    "patchNotes":  [
+                       {
+                           "date":  "13/12",
+                           "title":  "Chegou o launcher",
+                           "lines":  [
+                                         "Versão 0.1.3 do jogo",
+                                         "Instala e atualiza sozinho",
+                                         "Chega de baixar zip"
+                                     ]
+                       }
+                   ]
 }
