@@ -1,0 +1,10 @@
+{
+    "version":  "0.1.0",
+    "pub_date":  "2026-12-13T21:22:38Z",
+    "platforms":  {
+                      "windows-x86_64":  {
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSVFRpSHd0WHcrMzE3bHdTTGh4Vk8yM0lQMGVWNjhMaG9lVFpod0UvNG1sQ09uZEx0Q21EMUhpWW9PSktNYjUxbWRlNWRidE00VzZXVkpkSTUvR0tuOGErQmk2V0JiT2dBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTk2OTUyCWZpbGU6QVpGIExhdW5jaGVyXzAuMS4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjEuMApTZGR4UUwyYmxoUFljYW5nVEc2QVlIRjhYTGlmNTVRWGhJblVUditFaVVjck0yOWt2eisrMzF2cndNdWNsekVZMGxadTVVT3ZRUkNZVFNpYU5GTG1BQT09Cg==",
+                                             "url":  "https://github.com/billybrianm/azf-releases/releases/download/launcher-v0.1.0/AZF-Launcher-setup.exe"
+                                         }
+                  }
+}
