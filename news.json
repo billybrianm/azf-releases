@@ -7,6 +7,19 @@
     "patchNotes":  [
                        {
                            "date":  "14/12",
+                           "title":  "Versão 0.2.1",
+                           "lines":  [
+                                         "Ping com Alt + clique (segure para a roda)",
+                                         "Torre fica no alvo e só ataque básico puxa ela",
+                                         "Todo sono acaba quando um herói bate",
+                                         "Davi agora avisa que está saindo",
+                                         "A no chão anda atacando, e o herói continua atacando",
+                                         "Morto pode comprar e subir habilidade"
+                                     ],
+                           "url":  "https://github.com/billybrianm/azf-releases/releases/tag/game-v7"
+                       },
+                       {
+                           "date":  "14/12",
                            "title":  "Versão 0.2",
                            "lines":  [
                                          "Loja nova: mais de 60 itens, com abas, evolução e bebidas pra lane",
