@@ -6,6 +6,20 @@
               ],
     "patchNotes":  [
                        {
+                           "date":  "14/12",
+                           "title":  "Versão 0.2",
+                           "lines":  [
+                                         "Loja nova: mais de 60 itens, com abas, evolução e bebidas pra lane",
+                                         "Recall no B (e todo mundo vê) e loja no P",
+                                         "Comprou sem querer? Por 5 s o item vende pelo que você pagou",
+                                         "Torres mais fracas em creep, creeps param de crescer no minuto 10, respawn mais longo",
+                                         "Mais ouro por kill, creep, torre e assistência",
+                                         "Davi com cara nova, Helkii nerfado e a ult do Take agora ri",
+                                         "O changelog completo está no link"
+                                     ],
+                           "url":  "https://github.com/billybrianm/azf-releases/releases/tag/game-v5"
+                       },
+                       {
                            "date":  "13/12",
                            "title":  "Versão 0.1.6",
                            "lines":  [
