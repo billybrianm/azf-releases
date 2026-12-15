@@ -7,6 +7,18 @@
     "patchNotes":  [
                        {
                            "date":  "14/12",
+                           "title":  "Versão 0.2.2",
+                           "lines":  [
+                                         "Billy refeito: a bola quica e precisa ser pega, habilidades novas",
+                                         "Escudos aparecem na barra de vida",
+                                         "Neutros ficam mais fortes com o tempo e o Cezer ataca de verdade",
+                                         "Chat de time, F1 e Alt",
+                                         "Itens melhorados não perdem mais nada"
+                                     ],
+                           "url":  "https://github.com/billybrianm/azf-releases/releases/tag/game-v8"
+                       },
+                       {
+                           "date":  "14/12",
                            "title":  "Versão 0.2.1",
                            "lines":  [
                                          "Ping com Alt + clique (segure para a roda)",
