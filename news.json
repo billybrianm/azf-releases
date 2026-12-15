@@ -6,6 +6,21 @@
               ],
     "patchNotes":  [
                        {
+                           "date":  "15/12",
+                           "title":  "Versão 0.3.0",
+                           "lines":  [
+                                         "Névoa de guerra: muros, árvores e prédios tapam a visão",
+                                         "Selva nova com becos e porta dos fundos",
+                                         "Torres de vigia novas com tiro de bola de energia",
+                                         "Billy refeito: bola mais rápida, cai em distância variável, cortada e saque viagem em dois toques",
+                                         "Interface nova: loja, painel de quem você clica, números de dano e cura, marca de clique no chão",
+                                         "Pings inteligentes: Alt + clique em magia, vida, mana, ouro, itens, torres e heróis avisa o time",
+                                         "Menu de opções completo com teclas configuráveis",
+                                         "Mapa desfocado na contagem inicial"
+                                     ],
+                           "url":  "https://github.com/billybrianm/azf-releases/releases/tag/game-v9"
+                       },
+                       {
                            "date":  "14/12",
                            "title":  "Versão 0.2.2",
                            "lines":  [
