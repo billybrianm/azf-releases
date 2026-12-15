@@ -1,10 +1,10 @@
 {
-    "version":  "0.1.1",
-    "pub_date":  "2026-12-14T16:14:19Z",
+    "version":  "0.1.2",
+    "pub_date":  "2026-12-15T17:12:00Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSVFRpSHd0WHcrMzdVdHYvdDRGdndKSmorNzUrVFJuZGI4N21vVmZsTTExS1E4ckVyemdtQ0ZpU2lQZHdYT2RSMXdVVWxRTkpCdUZNd1NacjQxZmVJUG85Rm95T1NIU0F3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjY0ODUzCWZpbGU6QVpGIExhdW5jaGVyXzAuMS4xX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjEuMQpkenMzUnlHOGhJK0dFZENkZUdJdTcwZHJxOEhyTDdnY21XZXZUdGlxS3lBS3FDamFkQUVUQXFUaU9hVXdRRjF5ZGdHNjJIWGhNRnY2TGZWcXVRYjdBZz09Cg==",
-                                             "url":  "https://github.com/billybrianm/azf-releases/releases/download/launcher-v0.1.1/AZF-Launcher-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSVFRpSHd0WHcrMzVWUmlOd1hQWWdHUDF5Z2VmZGRTQzhRclBqRnJHZ1FkSGhidU1UUkd2cWhyaU1VcGxYRTkxNkRWYTkzQnVYOE1YTzBqckRSTWxHUFVxN1huRjRKT3dRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzU0NzE1CWZpbGU6QVpGIExhdW5jaGVyXzAuMS4yX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjEuMgpoSXd1OEtHUmZ1anNFK1QwVHF0cWJLWU1lRmJYN0V0L1h0a1B2TFpPVE12a1lRWmxQRWlBRGVHeitJL3BVbExEM21hc1dpY2ZiSXlNTnZFdCtycnBEdz09Cg==",
+                                             "url":  "https://github.com/billybrianm/azf-releases/releases/download/launcher-v0.1.2/AZF-Launcher-setup.exe"
                                          }
                   }
 }
