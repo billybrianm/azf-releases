@@ -6,6 +6,17 @@
               ],
     "patchNotes":  [
                        {
+                           "date":  "16/12",
+                           "title":  "Versão 0.3.1",
+                           "lines":  [
+                                         "O Baiano fala! E quem estiver perto ouve, inimigo também",
+                                         "T provoca (para 1 s e comemora), G agradece",
+                                         "Volume Vozes nas opções",
+                                         "Versão do jogo no canto do menu"
+                                     ],
+                           "url":  "https://github.com/billybrianm/azf-releases/releases/tag/game-v11"
+                       },
+                       {
                            "date":  "15/12",
                            "title":  "Versão 0.3.0",
                            "lines":  [
